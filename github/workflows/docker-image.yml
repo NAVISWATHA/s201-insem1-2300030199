@@ -29,7 +29,7 @@ jobs:
           context: ./Backend
           file: ./Backend/backend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/gitactions-backend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/travelmanagement-backend:latest
 
       - name: Build and push frontend image
         uses: docker/build-push-action@v5
@@ -37,4 +37,4 @@ jobs:
           context: ./Frontend
           file: ./Frontend/frontend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/gitactions-frontend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/travelmanagement-frontend:latest
